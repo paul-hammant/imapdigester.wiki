@@ -1,3 +1,5 @@
+![pic of outlook on iphone showing cc rollup](http://paulhammant.com/images/cc_rollup.jpg)
+
 # Goal
 
 - All credit card spending alerts rolled up into a single email
