@@ -6,7 +6,7 @@ Charges digest emails look like this (pic taken on an iPhone 5 SE in the Outlook
 
 ^ Imagine 'Cap1' lines amongst Citi, Chase and Amex :)
 
-What to do:
+*What to do:*
 
 1. Go get a CapitalOne credit card
 2. Register for email alerts
