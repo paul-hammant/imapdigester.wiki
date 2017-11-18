@@ -4,7 +4,7 @@ Charges digest emails look like this (pic taken on an iPhone 5 SE in the Outlook
 
 ![](http://paulhammant.com/images/cc_rollup.jpg)
 
-Imagine 'Cap1' lines amongst Citi, Chase and Amex :)
+^ Imagine 'Cap1' lines amongst Citi, Chase and Amex :)
 
 What to do:
 
