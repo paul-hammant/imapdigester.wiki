@@ -12,12 +12,12 @@ What to do:
 2. Register for email alerts
 3. Buy something
 4. go to the email in your Desktop email client, and view the "original source" of the email
-5. Copy/paste that to Notepad, Atom, Sublime (etc).
-6. Carefully replace the last four digits of your credit card with 9999
-7. Same for your email address to foo@example.com
+5. Copy/paste that raw source into a new file in Notepad, Atom, Sublime (etc).
+6. In that text file, carefully replace the last four digits of your credit card with 9999
+7. Similarly, word-replace **your** email address to foo@example.com
 8. Same for anything else you think identifies you, or your email account, or your card, or your possibly weird purchasing habits
-9. **Without changing anything else (especially not line endings or format), put it in a .txt file and email 
-it to me - paul@hammant.org**
+9. Without changing anything else (especially not line endings or format), put it in a .txt file and email 
+it **as an attachment** to me - paul@hammant.org. No, not a PDF or a pic, or inlined in the email - **as a plain text attachment please.**
 
 I'll take it and write the digester without checking it into Git or passing it to anyone else.  I'll email you back when it's done and maybe you can test it out :)
 
